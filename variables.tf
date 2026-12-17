@@ -32,3 +32,8 @@ variable "ssh_public_key_path" {
   type        = string
   default     = "~/.ssh/id_rsa.pub"
 }
+variable "disk_controller_type" {
+  description = "Disk controller: SCSI for older VM sizes, NVMe for v6 and newer"
+  type        = string
+  default     = "SCSI"
+}

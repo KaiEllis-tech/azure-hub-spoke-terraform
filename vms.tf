@@ -29,6 +29,7 @@ resource "azurerm_linux_virtual_machine" "vm" {
   size                  = var.vm_size
   admin_username        = var.admin_username
   network_interface_ids = [azurerm_network_interface.vm[each.key].id]
+  disk_controller_type  = var.disk_controller_type
   tags                  = local.tags
 
   admin_ssh_key {
